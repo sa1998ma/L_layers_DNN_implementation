@@ -1,0 +1,13 @@
+# pycharm
+.idea/
+
+# python cache
+__pycache__/
+*.pyc
+
+# datasets
+*.npz
+
+# os files
+.DS_Store
+Thumbs.db
